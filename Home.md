@@ -9,8 +9,9 @@ Please extend this list, it will help people find out what they can or can't use
 ## JS
 
 * [gulp-coffee](https://www.npmjs.org/package/gulp-coffee)
+* [gulp-uglify](https://www.npmjs.org/package/gulp-uglify)
 
 ## Generic
 
-* [gulp-concat](https://github.com/wearefractal/gulp-concat)
+* [gulp-concat](https://www.npmjs.org/package/gulp-concat)
 
