@@ -10,3 +10,7 @@ Please extend this list, it will help people find out what they can or can't use
 
 * [gulp-coffee](https://www.npmjs.org/package/gulp-coffee)
 
+## Generic
+
+* [gulp-concat](https://github.com/wearefractal/gulp-concat)
+
