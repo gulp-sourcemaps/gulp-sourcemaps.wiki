@@ -2,6 +2,7 @@
 * [gulp-concat](https://www.npmjs.org/package/gulp-concat)
 
 ##### JS
+* [gulp-amd-optimizer](https://www.npmjs.org/package/gulp-amd-optimizer)
 * [gulp-cjsx](https://www.npmjs.org/package/gulp-cjsx)
 * [gulp-coffee](https://www.npmjs.org/package/gulp-coffee)
 * [gulp-esnext](https://www.npmjs.org/package/gulp-esnext)
