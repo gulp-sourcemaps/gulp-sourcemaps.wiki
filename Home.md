@@ -1,4 +1,4 @@
-Please extend this list, it will help people find out what they can or can't use right now.
+## Plugins with gulp sourcemaps support
 
 ### Generic
 * [gulp-concat](https://www.npmjs.org/package/gulp-concat)
