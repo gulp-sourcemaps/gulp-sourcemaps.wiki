@@ -1,4 +1,3 @@
-## Plugins with gulp-sourcemaps support
 Please extend this list, it will help people find out what they can or can't use right now.
 
 ### Generic
