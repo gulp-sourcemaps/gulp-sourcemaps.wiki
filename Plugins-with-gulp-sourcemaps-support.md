@@ -1,5 +1,3 @@
-Plugins with gulp sourcemaps support:
-
 ##### Generic
 * [gulp-concat](https://www.npmjs.org/package/gulp-concat)
 
