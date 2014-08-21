@@ -3,6 +3,7 @@
 
 ##### JS
 * [gulp-amd-optimizer](https://www.npmjs.org/package/gulp-amd-optimizer)
+* [amd-optimize](https://www.npmjs.org/package/amd-optimize)
 * [gulp-cjsx](https://www.npmjs.org/package/gulp-cjsx)
 * [gulp-coffee](https://www.npmjs.org/package/gulp-coffee)
 * [gulp-esnext](https://www.npmjs.org/package/gulp-esnext)
