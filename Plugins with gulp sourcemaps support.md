@@ -23,3 +23,4 @@
 * [gulp-postcss](https://www.npmjs.org/package/gulp-postcss)
 * [gulp-pleeease](https://github.com/danielhusar/gulp-pleeease)
 * [gulp-autoprefixer](https://www.npmjs.org/package/gulp-autoprefixer)
+* [gulp-sass](https://www.npmjs.org/package/gulp-sourcemaps)
