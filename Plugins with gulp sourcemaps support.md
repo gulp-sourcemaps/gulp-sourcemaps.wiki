@@ -1,5 +1,6 @@
 ##### Generic
 * [gulp-concat](https://www.npmjs.org/package/gulp-concat)
+* [gulp-group-concat](https://www.npmjs.org/package/gulp-group-concat)
 
 ##### JS
 * [gulp-amd-optimizer](https://www.npmjs.org/package/gulp-amd-optimizer)
