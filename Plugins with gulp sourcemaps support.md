@@ -13,8 +13,10 @@
 * [gulp-gorilla](https://www.npmjs.org/package/gulp-gorilla)
 * [gulp-ng-annotate](https://www.npmjs.org/package/gulp-ng-annotate)
 * [gulp-pure-cjs](https://www.npmjs.org/package/gulp-pure-cjs)
+* [gulp-strip-ng-log](https://www.npmjs.org/package/gulp-strip-ng-log)
 * [gulp-sweetjs](https://www.npmjs.org/package/gulp-sweetjs)
 * [gulp-traceur](https://www.npmjs.org/package/gulp-traceur)
+* [gulp-transform-js-ast](https://www.npmjs.org/package/gulp-transform-js-ast)
 * [gulp-type](https://www.npmjs.org/package/gulp-type)
 * [gulp-uglify](https://www.npmjs.org/package/gulp-uglify)
 
