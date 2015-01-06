@@ -8,6 +8,7 @@
 * [gulp-cjsx](https://www.npmjs.org/package/gulp-cjsx)
 * [gulp-coffee](https://www.npmjs.org/package/gulp-coffee)
 * [gulp-dereserve](https://www.npmjs.org/package/gulp-dereserve)
+* [gulp-es6-module-transpiler](https://www.npmjs.org/package/gulp-es6-module-transpiler)
 * [gulp-esnext](https://www.npmjs.org/package/gulp-esnext)
 * [gulp-espower](https://www.npmjs.org/package/gulp-espower)
 * [gulp-gorilla](https://www.npmjs.org/package/gulp-gorilla)
