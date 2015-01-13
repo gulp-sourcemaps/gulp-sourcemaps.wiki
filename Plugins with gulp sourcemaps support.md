@@ -28,3 +28,4 @@
 * [gulp-pleeease](https://github.com/danielhusar/gulp-pleeease)
 * [gulp-autoprefixer](https://www.npmjs.org/package/gulp-autoprefixer)
 * [gulp-sass](https://www.npmjs.org/package/gulp-sass)
+* [gulp-stylus](https://www.npmjs.com/package/gulp-stylus)
