@@ -3,6 +3,7 @@
 * [gulp-group-concat](https://www.npmjs.org/package/gulp-group-concat)
 
 ##### JS
+* [gulp-6to5](https://www.npmjs.org/package/gulp-6to5)
 * [gulp-amd-optimizer](https://www.npmjs.org/package/gulp-amd-optimizer)
 * [amd-optimize](https://www.npmjs.org/package/amd-optimize)
 * [gulp-cjsx](https://www.npmjs.org/package/gulp-cjsx)
