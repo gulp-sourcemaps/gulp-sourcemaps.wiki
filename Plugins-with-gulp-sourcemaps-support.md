@@ -22,6 +22,7 @@
 * [gulp-type](https://www.npmjs.org/package/gulp-type)
 * [gulp-uglify](https://www.npmjs.org/package/gulp-uglify)
 * [gulp-cirru-script](https://www.npmjs.com/package/gulp-cirru-script)
+* [gulp-typescript](https://www.npmjs.com/package/gulp-typescript)
 
 ##### CSS
 * [gulp-less](https://www.npmjs.org/package/gulp-less)
