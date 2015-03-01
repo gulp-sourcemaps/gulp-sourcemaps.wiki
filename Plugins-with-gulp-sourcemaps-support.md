@@ -24,6 +24,7 @@
 * [gulp-cirru-script](https://www.npmjs.com/package/gulp-cirru-script)
 * [gulp-typescript](https://www.npmjs.com/package/gulp-typescript)
 * [gulp-react](https://github.com/sindresorhus/gulp-react)
+* [gulp-regenerator](https://github.com/sindresorhus/gulp-regenerator)
 
 ##### CSS
 * [gulp-less](https://www.npmjs.org/package/gulp-less)
