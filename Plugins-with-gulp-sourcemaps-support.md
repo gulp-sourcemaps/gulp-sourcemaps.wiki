@@ -23,14 +23,14 @@
 * [gulp-uglify](https://www.npmjs.org/package/gulp-uglify)
 * [gulp-cirru-script](https://www.npmjs.com/package/gulp-cirru-script)
 * [gulp-typescript](https://www.npmjs.com/package/gulp-typescript)
-* [gulp-react](https://github.com/sindresorhus/gulp-react)
-* [gulp-regenerator](https://github.com/sindresorhus/gulp-regenerator)
+* [gulp-react](https://www.npmjs.com/package/gulp-react)
+* [gulp-regenerator](https://www.npmjs.com/package/gulp-regenerator)
 
 ##### CSS
 * [gulp-less](https://www.npmjs.org/package/gulp-less)
 * [less-stream](https://www.npmjs.org/package/less-stream)
 * [gulp-postcss](https://www.npmjs.org/package/gulp-postcss)
-* [gulp-pleeease](https://github.com/danielhusar/gulp-pleeease)
+* [gulp-pleeease](https://www.npmjs.com/package/gulp-pleeease)
 * [gulp-autoprefixer](https://www.npmjs.org/package/gulp-autoprefixer)
 * [gulp-sass](https://www.npmjs.org/package/gulp-sass)
 * [gulp-stylus](https://www.npmjs.com/package/gulp-stylus)
