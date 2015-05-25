@@ -1,6 +1,7 @@
 ##### Generic
 * [gulp-concat](https://www.npmjs.org/package/gulp-concat)
 * [gulp-group-concat](https://www.npmjs.org/package/gulp-group-concat)
+* [gulp-rename](https://github.com/hparra/gulp-rename)
 
 ##### JS
 * [gulp-babel](https://www.npmjs.org/package/gulp-babel)
@@ -25,7 +26,6 @@
 * [gulp-typescript](https://www.npmjs.com/package/gulp-typescript)
 * [gulp-react](https://www.npmjs.com/package/gulp-react)
 * [gulp-regenerator](https://www.npmjs.com/package/gulp-regenerator)
-* [gulp-rename](https://github.com/hparra/gulp-rename)
 
 ##### CSS
 * [gulp-less](https://www.npmjs.org/package/gulp-less)
