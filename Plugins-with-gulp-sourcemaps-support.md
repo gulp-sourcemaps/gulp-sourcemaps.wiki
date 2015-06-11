@@ -26,6 +26,7 @@
 * [gulp-typescript](https://www.npmjs.com/package/gulp-typescript)
 * [gulp-react](https://www.npmjs.com/package/gulp-react)
 * [gulp-regenerator](https://www.npmjs.com/package/gulp-regenerator)
+* [gulp-wrap-js](https://www.npmjs.com/package/gulp-wrap-js)
 
 ##### CSS
 * [gulp-less](https://www.npmjs.org/package/gulp-less)
