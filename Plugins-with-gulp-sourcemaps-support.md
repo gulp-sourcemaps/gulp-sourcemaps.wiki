@@ -2,6 +2,7 @@
 * [gulp-concat](https://www.npmjs.org/package/gulp-concat)
 * [gulp-group-concat](https://www.npmjs.org/package/gulp-group-concat)
 * [gulp-rename](https://github.com/hparra/gulp-rename)
+* [gulp-header](https://github.com/tracker1/gulp-header)
 
 ##### JS
 * [gulp-babel](https://www.npmjs.org/package/gulp-babel)
