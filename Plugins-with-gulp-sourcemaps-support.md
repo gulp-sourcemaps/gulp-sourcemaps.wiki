@@ -30,6 +30,7 @@
 * [gulp-regenerator](https://www.npmjs.com/package/gulp-regenerator)
 * [gulp-requirejs-optimize](https://www.npmjs.com/package/gulp-requirejs-optimize)
 * [gulp-wrap-js](https://www.npmjs.com/package/gulp-wrap-js)
+* [gulp-angular-components](https://www.npmjs.com/package/gulp-angular-components)
 
 ##### CSS
 * [gulp-less](https://www.npmjs.org/package/gulp-less)
