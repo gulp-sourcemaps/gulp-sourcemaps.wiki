@@ -32,6 +32,7 @@
 * [gulp-wrap-js](https://www.npmjs.com/package/gulp-wrap-js)
 * [gulp-angular-components](https://www.npmjs.com/package/gulp-angular-components)
 * [google-closure-compiler](https://www.npmjs.com/package/google-closure-compiler)
+* [gulp-livescript](https://www.npmjs.com/package/gulp-livescript)
 
 ##### CSS
 * [gulp-less](https://www.npmjs.org/package/gulp-less)
