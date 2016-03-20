@@ -15,6 +15,7 @@
 * [gulp-esnext](https://www.npmjs.org/package/gulp-esnext)
 * [gulp-espower](https://www.npmjs.org/package/gulp-espower)
 * [gulp-gorilla](https://www.npmjs.org/package/gulp-gorilla)
+* [gulp-iife](https://www.npmjs.com/package/gulp-iife)
 * [gulp-jspm](https://www.npmjs.org/package/gulp-jspm)
 * [gulp-ng-annotate](https://www.npmjs.org/package/gulp-ng-annotate)
 * [gulp-pure-cjs](https://www.npmjs.org/package/gulp-pure-cjs)
