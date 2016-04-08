@@ -32,6 +32,7 @@
 * [gulp-requirejs-optimize](https://www.npmjs.com/package/gulp-requirejs-optimize)
 * [gulp-wrap-js](https://www.npmjs.com/package/gulp-wrap-js)
 * [gulp-angular-components](https://www.npmjs.com/package/gulp-angular-components)
+* [gulp-angular-embed-templates](https://github.com/laxa1986/gulp-angular-embed-templates)
 * [google-closure-compiler](https://www.npmjs.com/package/google-closure-compiler)
 * [gulp-livescript](https://www.npmjs.com/package/gulp-livescript)
 
