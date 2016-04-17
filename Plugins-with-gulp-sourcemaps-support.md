@@ -1,6 +1,7 @@
 ##### Generic
 * [gulp-concat](https://www.npmjs.org/package/gulp-concat)
 * [gulp-group-concat](https://www.npmjs.org/package/gulp-group-concat)
+* [gulp-include](https://www.npmjs.com/package/gulp-include)
 * [gulp-rename](https://github.com/hparra/gulp-rename)
 * [gulp-reference](https://github.com/Samlv9/gulp-reference)
 
