@@ -41,6 +41,7 @@
 * [gulp-autoprefixer](https://www.npmjs.org/package/gulp-autoprefixer)
 * [gulp-clean-css](https://www.npmjs.com/package/gulp-clean-css)
 * [gulp-cssnano](https://www.npmjs.com/package/gulp-cssnano)
+* [gulp-csso](https://www.npmjs.com/package/gulp-csso)
 * [gulp-less](https://www.npmjs.org/package/gulp-less)
 * [gulp-minify-inline](https://www.npmjs.com/package/gulp-minify-inline)
 * [gulp-pleeease](https://www.npmjs.com/package/gulp-pleeease)
