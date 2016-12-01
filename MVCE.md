@@ -1,6 +1,9 @@
+#TLDR; Modify [this](https://github.com/floridoo/gulp-sourcemaps/issues/161#issuecomment-264075239) example
+Use the above example link share your problem as a tar or zip via dropbox or google drive.
+
 # How to create a Minimal, Complete, and Verifiable example<sup>\*</sup> (MCVE)
 
-<sub>\*: Humbly reproduced and possibly slightly modified from an original at [stackoverflow.com](http://stackoverflow.com/help/mcve). Note that this write-up offers general advice. Interpolate if appropriate when [discussing this project](https://github.com/angular-ui/angular-google-maps/issues).</sub>
+<sub>\*: Humbly reproduced and possibly slightly modified from an original at [stackoverflow.com](http://stackoverflow.com/help/mcve). Note that this write-up offers general advice. Interpolate if appropriate when [discussing this project](https://github.com/floridoo/gulp-sourcemaps/issues).</sub>
 
 When asking a question about a problem caused by your code, you will get much better answers if you provide code people can use to reproduce the problem. That code should be …
 
