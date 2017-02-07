@@ -36,6 +36,7 @@
 * [gulp-typescript](https://www.npmjs.com/package/gulp-typescript)
 * [gulp-uglify](https://www.npmjs.org/package/gulp-uglify)
 * [gulp-wrap-js](https://www.npmjs.com/package/gulp-wrap-js)
+* [gulp-combine](https://www.npmjs.com/package/gulp-combine)
 
 ##### CSS
 * [gulp-autoprefixer](https://www.npmjs.org/package/gulp-autoprefixer)
