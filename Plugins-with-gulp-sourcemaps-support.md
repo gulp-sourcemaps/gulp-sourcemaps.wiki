@@ -39,7 +39,7 @@
 * [gulp-combine](https://www.npmjs.com/package/gulp-combine)
 
 ##### CSS
-* [gulp-autoprefixer](https://www.npmjs.org/package/gulp-autoprefixer) Currently broken, it removes relative path information from sources, making it impossible to chain with other plugins.
+* [gulp-autoprefixer](https://www.npmjs.org/package/gulp-autoprefixer) Currently broken<sup>1</sup>
 * [gulp-clean-css](https://www.npmjs.com/package/gulp-clean-css)
 * [gulp-cssnano](https://www.npmjs.com/package/gulp-cssnano)
 * [gulp-csso](https://www.npmjs.com/package/gulp-csso)
@@ -50,3 +50,5 @@
 * [gulp-sass](https://www.npmjs.org/package/gulp-sass)
 * [gulp-stylus](https://www.npmjs.com/package/gulp-stylus)
 * [less-stream](https://www.npmjs.org/package/less-stream)
+
+<sup>1</sup> gulp-autoprefixer removes path information from sources, which makes it impossible to chain with other plugins.
