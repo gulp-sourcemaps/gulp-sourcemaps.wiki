@@ -39,7 +39,7 @@
 * [gulp-combine](https://www.npmjs.com/package/gulp-combine)
 
 ##### CSS
-* [gulp-autoprefixer](https://www.npmjs.org/package/gulp-autoprefixer)
+* [gulp-autoprefixer](https://www.npmjs.org/package/gulp-autoprefixer) Currently broken, it removes relative path information from sources, making it impossible to chain with other plugins.
 * [gulp-clean-css](https://www.npmjs.com/package/gulp-clean-css)
 * [gulp-cssnano](https://www.npmjs.com/package/gulp-cssnano)
 * [gulp-csso](https://www.npmjs.com/package/gulp-csso)
