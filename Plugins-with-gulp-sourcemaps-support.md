@@ -35,6 +35,7 @@
 * [gulp-type](https://www.npmjs.org/package/gulp-type)
 * [gulp-typescript](https://www.npmjs.com/package/gulp-typescript)
 * [gulp-uglify](https://www.npmjs.org/package/gulp-uglify)
+* [gulp-uglify-es](https://www.npmjs.org/package/gulp-uglify-es)
 * [gulp-wrap-js](https://www.npmjs.com/package/gulp-wrap-js)
 * [gulp-combine](https://www.npmjs.com/package/gulp-combine)
 
