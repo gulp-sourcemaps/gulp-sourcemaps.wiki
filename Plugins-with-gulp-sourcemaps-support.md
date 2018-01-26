@@ -48,6 +48,7 @@
 * [gulp-minify-inline](https://www.npmjs.com/package/gulp-minify-inline)
 * [gulp-pleeease](https://www.npmjs.com/package/gulp-pleeease)
 * [gulp-postcss](https://www.npmjs.org/package/gulp-postcss)
+* [gulp-rtlcss](https://www.npmjs.com/package/gulp-rtlcss)
 * [gulp-sass](https://www.npmjs.org/package/gulp-sass)
 * [gulp-stylus](https://www.npmjs.com/package/gulp-stylus)
 * [less-stream](https://www.npmjs.org/package/less-stream)
