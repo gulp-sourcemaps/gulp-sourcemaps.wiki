@@ -54,4 +54,4 @@
 * [gulp-stylus](https://www.npmjs.com/package/gulp-stylus)
 * [less-stream](https://www.npmjs.org/package/less-stream)
 
-<sup>1</sup> gulp-autoprefixer removes path information from sources, which makes it impossible to chain with other plugins.
+<sup>1</sup> gulp-autoprefixer removes path information from sources, which makes it impossible to chain with other plugins. Instead, use [gulp-postcss](https://www.npmjs.org/package/gulp-postcss) together with [autoprefixer](https://www.npmjs.com/package/autoprefixer).
