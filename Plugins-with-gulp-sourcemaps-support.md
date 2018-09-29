@@ -30,6 +30,7 @@
 * [gulp-requirejs-optimize](https://www.npmjs.com/package/gulp-requirejs-optimize)
 * [gulp-strip-ng-log](https://www.npmjs.org/package/gulp-strip-ng-log)
 * [gulp-sweetjs](https://www.npmjs.org/package/gulp-sweetjs)
+* [gulp-terser](https://www.npmjs.org/package/gulp-terser)
 * [gulp-traceur](https://www.npmjs.org/package/gulp-traceur)
 * [gulp-transform-js-ast](https://www.npmjs.org/package/gulp-transform-js-ast)
 * [gulp-type](https://www.npmjs.org/package/gulp-type)
