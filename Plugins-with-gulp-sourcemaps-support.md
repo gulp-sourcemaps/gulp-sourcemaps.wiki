@@ -21,6 +21,7 @@
 * [gulp-espower](https://www.npmjs.org/package/gulp-espower)
 * [gulp-gorilla](https://www.npmjs.org/package/gulp-gorilla)
 * [gulp-iife](https://www.npmjs.com/package/gulp-iife)
+* [gulp-javascript-obfuscator](https://www.npmjs.com/package/gulp-javascript-obfuscator)
 * [gulp-jspm](https://www.npmjs.org/package/gulp-jspm)
 * [gulp-livescript](https://www.npmjs.com/package/gulp-livescript)
 * [gulp-ng-annotate](https://www.npmjs.org/package/gulp-ng-annotate)
