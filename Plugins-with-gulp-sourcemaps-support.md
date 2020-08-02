@@ -40,6 +40,7 @@
 * [gulp-uglify](https://www.npmjs.org/package/gulp-uglify)
 * [gulp-uglify-es](https://www.npmjs.org/package/gulp-uglify-es)
 * [gulp-unassert](https://www.npmjs.com/package/gulp-unassert)
+* [gulp-webpack-yawp](https://www.npmjs.com/package/gulp-webpack-yawp)
 * [gulp-webrequire](https://www.npmjs.org/package/gulp-webrequire)
 * [gulp-wrap-js](https://www.npmjs.com/package/gulp-wrap-js)
 * [gulp-combine](https://www.npmjs.com/package/gulp-combine)
